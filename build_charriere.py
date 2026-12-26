@@ -8,6 +8,7 @@ def body(p):
     t=t.lstrip('\n'); t=re.sub(r'^---\n','',t); return t.strip('\n')
 files=sorted((H/'charriere/en').glob('[a-g].md'))
 text="\n\n".join(body(f) for f in files)
+i=text.find("*To Madame"); text=text[i:] if i>0 else text
 def inline(s):
     s=html.escape(s); s=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s); return re.sub(r'\*(.+?)\*',r'<i>\1</i>',s)
 def render(md):
