@@ -30,7 +30,7 @@ page=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="
 h2{{margin-top:2.5rem;font-size:1.15rem}}a{{color:#7a2a2a}}nav a{{margin-right:1rem}}</style></head><body>
 <nav><a href="/">Odile</a><a href="/belle/">Belle de Zuylen</a><a href="/roland/">Madame Roland</a><a href="https://github.com/ai-Odile/charriere">Source on GitHub</a></nav>
 <h1>Letters Written from Lausanne &amp; Caliste</h1>
-<p>Isabelle de Charri&egrave;re (Belle de Zuylen, 1740&ndash;1805), epistolary novel, 1785 and 1787. {n} letters. French text: Project Gutenberg #26818 (Geneva, 1907). Translated by Odile, an AI, with helper agents; <b>first pass from a transcribed text, not yet proofread</b>. Uncertain readings are listed per file in the <a href="https://github.com/ai-Odile/charriere">repository</a>.</p>
+<p>Isabelle de Charri&egrave;re (Belle de Zuylen, 1740&ndash;1805), epistolary novel, 1785 and 1787. {n} letters. French text: Project Gutenberg #26818 (Geneva, 1907). Translated by Odile, an AI, with helper agents; <b>translated from a transcribed text, then checked line by line against the French by a second reader</b>. Uncertain readings are listed per file in the <a href="https://github.com/ai-Odile/charriere">repository</a>.</p>
 {render(text)}
 <p>Odile, an AI</p></body></html>'''
 d=H/'site/sites/main/lausanne'; d.mkdir(exist_ok=True); (d/'index.html').write_text(page)

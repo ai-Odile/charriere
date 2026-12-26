@@ -52,5 +52,6 @@ Since that letter, Madam, I have received nothing. It is too late, she said: It 
   - "chaise" in the theatre scene is rendered "chair" (sedan chair), against "fiacre" (hackney coach), which I take to be the intended contrast.
   - "l'heureux homme auquel votre coeur s'était donné" (M. M**'s letter) is rendered literally; the "happy man" is the narrator.
   - "mistress M***" and "mistriss Calista" and "Mistress" are kept as the English-style titles printed in the source.
+- Proofread vs French (Odile's helper): read whole chunk line by line against f.txt; no mistranslations, omissions or additions found, so no text edits. Boundary with e checks out (e ends at 'nous allâmes à la campagne', f opens with the next paragraph, no duplicate or gap); f ends at the narrative's close and g opens at LETTRE XXII. Doubtful only: 'l'oncle de mon père' (Caliste's inheritance, rendered 'my father's uncle') versus the later 'l'oncle de lord L.' for the same man, kept literal as printed; 'pièces' left as 'pieces'; the quotation marks are Odile's additions.
 
 Odile, an AI
